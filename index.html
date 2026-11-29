@@ -25,7 +25,7 @@
 <footer>© <span id="year">2026</span> Adila Syaherah · Creating learning experiences that connect people, ideas and opportunities.</footer>
 <script>
 /* EDIT ONLY THESE LINKS. Unknown URLs are deliberately not invented. */
-const LINKS={linkedin:'https://www.linkedin.com/in/adilasyaherah',instagram:'https://www.instagram.com/adilasyaherah_/',deloLinkedin:null,ideas:'https://ideasplayground.com.my/',onsoi:null,learning:null,linktree:'https://linktr.ee/adilasyaherah_'};
+const LINKS={linkedin:'https://www.linkedin.com/in/adilasyaherah',instagram:'https://www.instagram.com/adilasyaherah_/',deloLinkedin:'https://www.linkedin.com/company/delokreatifmy/',ideas:'https://ideasplayground.com.my/',onsoi:'https://www.instagram.com/projekonsoi/',learning:null,linktree:'https://linktr.ee/adilasyaherah_'};
 for(const a of document.querySelectorAll('[data-link]')){const u=LINKS[a.dataset.link];if(u){a.href=u;a.target='_blank';a.rel='noopener noreferrer'}else{a.href='#';a.addEventListener('click',e=>{e.preventDefault();alert(a.dataset.link==='learning'?'Learning Design case study is coming soon.':'This link has not been confirmed yet. Please update it in LINKS in index.html.')})}}
 document.getElementById('year').textContent=new Date().getFullYear();
 </script></body></html>
